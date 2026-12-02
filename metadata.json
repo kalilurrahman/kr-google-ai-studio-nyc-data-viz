@@ -1,0 +1,6 @@
+{
+  "name": "NYC Motor Vehicle Collisions Dashboard",
+  "description": "Interactive data visualization and analytics dashboard for the NYC Open Data Motor Vehicle Collisions (Crashes) dataset featuring 10 responsive SVG charts, borough and factor filters, live Socrata API sync, and CSV export.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
